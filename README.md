@@ -33,3 +33,7 @@ claude mcp add --scope user local-codegen -- uv run --directory ~/dev/home-infra
 ## Tests
 
 `uv run pytest`
+
+## License
+
+MIT

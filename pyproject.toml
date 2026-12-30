@@ -2,6 +2,7 @@
 name = "codegen-mcp"
 version = "0.1.0"
 description = "MCP server that delegates small codegen tasks to a model behind llm-gateway"
+license = "MIT"
 requires-python = ">=3.12"
 dependencies = [
     "httpx>=0.28",
