@@ -19,7 +19,7 @@ MCP server that lets Claude Code hand small jobs to a model behind `llm-gateway`
 `llm-gateway` must be running.
 
 ```bash
-cp .env.example .env   # set LITELLM_MASTER_KEY
+cp .env.example .env   # set LITELLM_API_KEY
 uv sync
 claude mcp add --scope user local-codegen -- uv run --directory ~/dev/home-infra/codegen-mcp server.py
 ```

@@ -22,7 +22,7 @@ from files import (
 load_dotenv(Path(__file__).with_name(".env"))
 
 BASE_URL = os.environ.get("LITELLM_BASE_URL", "http://localhost:4000").rstrip("/")
-API_KEY = os.environ.get("LITELLM_MASTER_KEY", "")
+API_KEY = os.environ.get("LITELLM_API_KEY", "")
 
 # Longer than local-codegen's 300s gateway timeout, so the gateway's error
 # arrives before this client gives up.
